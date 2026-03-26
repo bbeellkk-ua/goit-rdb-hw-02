@@ -1,0 +1,10 @@
+// Перша нормальна форма (1НФ)
+
+Table orders_1nf {
+  id int [pk]
+  product_name varchar [pk]
+  count int
+  client_address varchar
+  date date
+  client varchar
+}

@@ -1,0 +1,9 @@
+// Оригінальна (ненормалізована) таблиця
+
+Table orders_unnormalized {
+  id int [pk]
+  product_name_and_count varchar
+  client_address varchar
+  date date
+  client varchar
+}

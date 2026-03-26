@@ -1,0 +1,23 @@
+// Третя нормальна форма (3НФ)
+
+Table clients {
+  id int [pk, increment]
+  name varchar
+  address varchar
+}
+
+Table orders {
+  id int [pk, increment]
+  client_id int [ref: > clients.id]
+  date date
+}
+
+Table order_products {
+  order_id int [ref: > orders.id]
+  name varchar
+  count int
+
+  indexes {
+    (order_id, name) [pk]
+  }
+}

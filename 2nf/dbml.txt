@@ -1,0 +1,18 @@
+// Друга нормальна форма (2НФ)
+
+Table orders {
+  id int [pk]
+  client_address varchar
+  date date
+  client varchar
+}
+
+Table order_products {
+  order_id int [ref: > orders.id]
+  name varchar
+  count int
+
+  indexes {
+    (order_id, name) [pk]
+  }
+}
